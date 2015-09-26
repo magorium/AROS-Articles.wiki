@@ -1,1 +1,3 @@
 Welcome to the AROS-Wiki wiki!
+
+[articles]
