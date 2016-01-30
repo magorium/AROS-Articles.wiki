@@ -2,7 +2,7 @@
 
 List of articles related to AROS
 
-[[GRUB]]
-[[AROS' package system]]
-[[colours]]
-[[AROS' default icons]]
+* [[GRUB]]
+* [[AROS' package system]]
+* [[colours]]
+* [[AROS' default icons]]
