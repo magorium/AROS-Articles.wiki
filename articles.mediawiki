@@ -10,17 +10,17 @@ List of articles related to AROS
 References
 
 * AEROS
-** [[http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=9581&forum=1 AEROS for Pi Screenmode]]
+** [http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=9581&forum=1 AEROS for Pi Screenmode]
 * AROS hosted
-** [[https://en.wikibooks.org/wiki/Aros/Platforms/Installing_on_*nix#How_to_mount_some_device_or_directory_.28for_example_a_dvd-drive.29_as_a_drive_under_aros_hosted.3F Mount device or directory under AROS hosted]]
-** [[http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=9448&forum=1 Add folders as devices in AROS hosted]]
-** [[http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=5915&forum=4 Mounting hard drives on Windows-hosted]]
-** [[http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=8752&forum=4 Harddrives on linux hosted aros]]
-** [[http://aros-exec.org/modules/newbb/viewtopic.php?post_id=81806#forumpost81806 Icaros hosted]]
-** [[http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=8713&forum=1 aros linux hosted - problem with filesystems access]]
-** [[http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=3843&forum=24 Linux hosted icaros]]
+** [https://en.wikibooks.org/wiki/Aros/Platforms/Installing_on_*nix#How_to_mount_some_device_or_directory_.28for_example_a_dvd-drive.29_as_a_drive_under_aros_hosted.3F Mount device or directory under AROS hosted]
+** [http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=9448&forum=1 Add folders as devices in AROS hosted]
+** [http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=5915&forum=4 Mounting hard drives on Windows-hosted]
+** [http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=8752&forum=4 Harddrives on linux hosted aros]
+** [http://aros-exec.org/modules/newbb/viewtopic.php?post_id=81806#forumpost81806 Icaros hosted]
+** [http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=8713&forum=1 aros linux hosted - problem with filesystems access]
+** [http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=3843&forum=24 Linux hosted icaros]
 * Development
-** [[http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=9274&forum=2 AROS binutils for mingw]]
-** [[http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=8855&forum=2 Debug output hosted]]
+** [http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=9274&forum=2 AROS binutils for mingw]
+** [http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=8855&forum=2 Debug output hosted]
 * Wallpaper
-** [[http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=8852&forum=1 Walpaper issue with length of filename]]
+** [http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=8852&forum=1 Walpaper issue with length of filename]
