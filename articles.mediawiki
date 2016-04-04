@@ -30,3 +30,6 @@ RPi3 references
 
 * How funny to recieve a noobs package with noobs 1.4.1 and not getting an answer from official forums on why the darn things doesn't boot. Fortunately and at least the people at ModMyPi know what they are talking about and present [http://forum.modmypi.com/technical-support/raspberry-pi-3-boot-problem-t395.html the answer].
 * [https://www.raspberrypi.org/forums/viewtopic.php?f=91&t=139197 Another question] that deserves a proper answer. WiFi simply sucks when you have around 20 neighbours each with multiple WiFi devices.
+* [https://github.com/raspberrypi Raspberry pi on github]
+* [https://www.raspberrypi.org/forums/viewtopic.php?f=72&t=137963&p=918270#p915771 Entering aarch64 execution state]
+
