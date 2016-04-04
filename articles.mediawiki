@@ -24,3 +24,9 @@ References
 ** [http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=8855&forum=2 Debug output hosted]
 * Wallpaper
 ** [http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=8852&forum=1 Walpaper issue with length of filename]
+
+
+RPi3 references
+
+* How funny to recieve a noobs package with noobs 1.4.1 and not getting an answer from official forums on why the darn things doesn't boot. Fortunately and at least the people at ModMyPi know what they are talking about and present [http://forum.modmypi.com/technical-support/raspberry-pi-3-boot-problem-t395.html the answer].
+* [https://www.raspberrypi.org/forums/viewtopic.php?f=91&t=139197 Another question] that deserves a proper answer. WiFi simply sucks when you have around 20 neighbours each with multiple WiFi devices.
